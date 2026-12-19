@@ -30,7 +30,7 @@ lazy val kuyfi = (projectMatrix in file("."))
       "org.typelevel"          %% "cats-core"               % "2.13.0",
       "com.eed3si9n"           %% "treehugger"              % "0.5.0",
       "org.scala-lang.modules" %% "scala-collection-compat" % "2.14.0",
-      "org.scalameta"          %% "munit"                   % "1.3.6" % Test
+      "org.scalameta"          %% "munit"                   % "1.3.7" % Test
     ),
     testFrameworks += new TestFramework("munit.Framework"),
     scalacOptions ~= (_.filterNot(
